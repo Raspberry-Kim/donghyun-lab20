@@ -3,8 +3,8 @@ message: "If you use this software, please cite it using the metadata below."
 title: "Donghyunpe (동현페): a browser laboratory that runs the 1999 Game Boy Color version of Prince of Persia as a program translated to JavaScript with a redrawn heroine, with the starting level, remaining time, health, colour mode and music set through the esoteric language Donghyun-lang"
 type: software
 doi: "10.5281/zenodo.24430550"
-version: "0.64"
-date-released: "2026-11-23"
+version: "0.65"
+date-released: "2026-12-04"
 authors:
   - family-names: Kim
     given-names: Dong Hyun
@@ -56,7 +56,9 @@ abstract: >-
   longer among the examples, which become twelve, each of the six
   sorties in greyscale and in colour. Version 0.64 turns the sound
   device back on whenever it is not running, including the interrupted
-  state that Safari leaves after a tab switch or a call.
+  state that Safari leaves after a tab switch or a call. Version 0.65
+  rewords one row of the controls table and two sections of the
+  "Mathematical principles" page; nothing else changes.
   Rights: the translated program in pe/core.js and the 228,169 bytes of
   level, background, sound and table data in pe/data.js come from the
   original game and belong to its rights holders. They are in the
