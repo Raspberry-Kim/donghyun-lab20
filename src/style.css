@@ -1,6 +1,8 @@
 @font-face{font-family:'Black Han Sans';src:url('./fonts/BlackHanSans.woff2') format('woff2');font-display:swap;font-weight:400}
 @font-face{font-family:'Pretendard';src:url('./fonts/PretendardVariable.woff2') format('woff2');font-display:swap;font-weight:100 900}
 @font-face{font-family:'Nanum Gothic Coding';src:url('./fonts/NanumGothicCoding.woff2') format('woff2');font-display:swap;font-weight:400}
+/* ‘맅’(U+B9C5) 한 글자 글꼴 Donghyun Rit Display. 검은고딕에 없는 글자라 같은 글꼴의 윤곽으로 만든 것을 동현맅에서 가져왔다. Copyright 2015 The Black Han Sans Project Authors · SIL Open Font License 1.1 (https://openfontlicense.org) */
+@font-face{font-family:'Black Han Sans';src:url('./fonts/DonghyunRit-Display.woff2') format('woff2');font-display:swap;font-weight:400;unicode-range:U+B9C5}
 :root{
   --bg:#f4eee2;--paper:#fbf7ef;--surface2:#efe7d8;--ink:#26211c;--muted:#6e6356;--line:#d9cdb8;--accent:#f2b705;--dark:#221e1a;--error:#b8321f;
   --red:#c8402f;--blue:#2f62c8;
@@ -373,6 +375,19 @@ table.proto td:first-child{color:var(--ink);white-space:nowrap;font-family:var(-
 @media(max-width:780px){
  .series-strip .series-links:has(.series-item:nth-child(25):last-child){grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}
  .series-strip .series-links:has(.series-item:nth-child(25):last-child) .series-item[data-series="lang"]{grid-column:span 2;grid-row:auto}
+}
+
+/* SERIES-26: 26칸(동현랭 + 25실험실)은 짝수라 모두 같은 크기. 데스크톱 13열×2줄, 휴대폰 두 열. */
+@media(min-width:781px){
+ .series-strip .series-links:has(.series-item:nth-child(26):last-child){grid-template-columns:repeat(13,minmax(0,1fr));grid-template-rows:repeat(2,1fr);grid-auto-flow:row;min-width:0}
+ .series-strip .series-links:has(.series-item:nth-child(26):last-child) .series-note{white-space:normal;word-break:keep-all}
+ .series-strip:has(.series-item:nth-child(26):last-child) .series-context{word-break:keep-all}
+}
+@media(min-width:781px) and (max-width:840px){
+ .series-strip .series-links:has(.series-item:nth-child(26):last-child) .series-name{font-size:14px}
+}
+@media(max-width:780px){
+ .series-strip .series-links:has(.series-item:nth-child(26):last-child){grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}
 }
 
 
